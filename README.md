@@ -14,6 +14,9 @@ Knowledge is freedom. Take these, adapt them, and share what you learn.
 | [studio-ceo-getting-started](skills/studio-ceo-getting-started/SKILL.md) | First-conversation interview that sets up an orchestrator agent with the owner's project, team, approvals, and daily cadence. |
 | [speed-of-thought-making](skills/speed-of-thought-making/SKILL.md) | Turn a creative idea into a verified, shippable piece fast: tiny preview first, objective audio/video checks, two-round cap then switch methods. |
 | [seedcraft](skills/seedcraft/SKILL.md) | Hybrid of the Seed Architecture bible, playtest and gene selection, and AETHERA: design, build, evolve, playtest and verify living apps, games and worlds, including multi-agent studio orchestration. |
+| [seedcraft-codex](skills/seedcraft-codex/SKILL.md) | Seedcraft Codex: the exact laws, lifecycle, registry schema, layer contracts and atomic save spec. |
+| [seed-playtest](skills/seed-playtest/SKILL.md) | Playtest plans, evidence-based build checks, and keep/kill/mutate gene selection. |
+| [seed-upgrade](skills/seed-upgrade/SKILL.md) | Reinvent an old prototype, project or skill to the current Seedcraft standard without losing the original or saves. |
 
 ## How to use a skill
 

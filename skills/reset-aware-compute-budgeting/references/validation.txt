@@ -1,0 +1,45 @@
+test_below_reserve (__main__.BudgetTests.test_below_reserve) ... ok
+test_duplicate_job (__main__.BudgetTests.test_duplicate_job) ... ok
+test_evidence_unique (__main__.BudgetTests.test_evidence_unique) ... ok
+test_invalid_observation (__main__.BudgetTests.test_invalid_observation) ... ok
+test_invalid_request (__main__.BudgetTests.test_invalid_request) ... ok
+test_no_credit_as_capacity (__main__.BudgetTests.test_no_credit_as_capacity) ... ok
+test_over_budget (__main__.BudgetTests.test_over_budget) ... ok
+test_reserve_exact (__main__.BudgetTests.test_reserve_exact) ... ok
+test_reset_no_confirmation (__main__.BudgetTests.test_reset_no_confirmation) ... ok
+test_reset_preserve_credit (__main__.BudgetTests.test_reset_preserve_credit) ... ok
+test_reset_unreconciled (__main__.BudgetTests.test_reset_unreconciled) ... ok
+test_same_cycle_no_refill (__main__.BudgetTests.test_same_cycle_no_refill) ... ok
+test_shared_total (__main__.BudgetTests.test_shared_total) ... ok
+test_small_round_up (__main__.BudgetTests.test_small_round_up) ... ok
+test_stale (__main__.BudgetTests.test_stale) ... ok
+test_unknown (__main__.BudgetTests.test_unknown) ... ok
+test_unverified_no_credit (__main__.BudgetTests.test_unverified_no_credit) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.001s
+
+OK
+test_alias (__main__.Tests.test_alias) ... ok
+test_all_dimensions (__main__.Tests.test_all_dimensions) ... ok
+test_better (__main__.Tests.test_better) ... ok
+test_cohort (__main__.Tests.test_cohort) ... ok
+test_coverage (__main__.Tests.test_coverage) ... ok
+test_duplicate_job (__main__.Tests.test_duplicate_job) ... ok
+test_failed_attempt_cost (__main__.Tests.test_failed_attempt_cost) ... ok
+test_independent_reset (__main__.Tests.test_independent_reset) ... ok
+test_missing_dimension (__main__.Tests.test_missing_dimension) ... ok
+test_missing_usage (__main__.Tests.test_missing_usage) ... ok
+test_quality (__main__.Tests.test_quality) ... ok
+test_request_gate (__main__.Tests.test_request_gate) ... ok
+test_token_gate (__main__.Tests.test_token_gate) ... ok
+test_unknown_dimension (__main__.Tests.test_unknown_dimension) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK
+Synthetic units, not actual provider tokens
+cycle 1: {'Agent A': 300, 'Agent B': 250, 'Agent C': 150} optional remaining: 100 credits: {'Agent A': 5}
+cycle 2: new observed remaining = 900 optional remaining = 700 carried credits = {'Agent A': 5}
+Skill is valid!

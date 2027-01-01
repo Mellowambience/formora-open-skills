@@ -15,6 +15,7 @@ Knowledge is freedom. Take these, adapt them, and share what you learn.
 | [seed-playtest-and-gene-selection](skills/seed-playtest-and-gene-selection/SKILL.md) | Playtests small game experiments and keeps the strongest mechanics while logging what failed. |
 | [seedcraft-the-seed-architecture-bible](skills/seedcraft-the-seed-architecture-bible/SKILL.md) | Engine-agnostic framework for designing and evolving living apps, games, and worlds. |
 | [studio-ceo-getting-started](skills/studio-ceo-getting-started/SKILL.md) | First-conversation interview that sets up an orchestrator agent with the owner's project, team, approvals, and daily cadence. |
+| [speed-of-thought-making](skills/speed-of-thought-making/SKILL.md) | Turn a creative idea into a verified, shippable piece fast: tiny preview first, objective audio/video checks, two-round cap then switch methods. |
 
 ## How to use a skill
 

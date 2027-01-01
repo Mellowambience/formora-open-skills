@@ -8,14 +8,12 @@ Knowledge is freedom. Take these, adapt them, and share what you learn.
 
 | Skill | What it does |
 | --- | --- |
-| [aethera-living-genesis](skills/aethera-living-genesis/SKILL.md) | Master protocol that combines Seed Architecture, studio orchestration, playtesting, and evidence-based verification. |
 | [lessons-loop](skills/lessons-loop/SKILL.md) | Keeps a shared playbook of lessons that agents read before a task and update after it. |
 | [passive-income-weekly-loop](skills/passive-income-weekly-loop/SKILL.md) | Weekly loop for reviewing, shipping, and drafting promotion for a few digital income streams, with human approval gates. |
 | [reset-aware-compute-budgeting](skills/reset-aware-compute-budgeting/SKILL.md) | Allocates AI compute across resets while preserving an owner reserve and verified work; includes offline scripts and tests. |
-| [seed-playtest-and-gene-selection](skills/seed-playtest-and-gene-selection/SKILL.md) | Playtests small game experiments and keeps the strongest mechanics while logging what failed. |
-| [seedcraft-the-seed-architecture-bible](skills/seedcraft-the-seed-architecture-bible/SKILL.md) | Engine-agnostic framework for designing and evolving living apps, games, and worlds. |
 | [studio-ceo-getting-started](skills/studio-ceo-getting-started/SKILL.md) | First-conversation interview that sets up an orchestrator agent with the owner's project, team, approvals, and daily cadence. |
 | [speed-of-thought-making](skills/speed-of-thought-making/SKILL.md) | Turn a creative idea into a verified, shippable piece fast: tiny preview first, objective audio/video checks, two-round cap then switch methods. |
+| [seedcraft](skills/seedcraft/SKILL.md) | Hybrid of the Seed Architecture bible, playtest and gene selection, and AETHERA: design, build, evolve, playtest and verify living apps, games and worlds, including multi-agent studio orchestration. |
 
 ## How to use a skill
 

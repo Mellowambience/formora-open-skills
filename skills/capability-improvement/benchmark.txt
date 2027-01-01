@@ -1,0 +1,7 @@
+Synthetic task: preserve first unique ID, keep input order
+Baseline:  3/6 contract cases
+Candidate: 6/6 contract cases
+Held-out:  3/3
+Verdict:   APPROVE
+7 decision-gate assertions passed
+Scope: fixture correctness only. No provider evaluation, live deployment or measured speedup.

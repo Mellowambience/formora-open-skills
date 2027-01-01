@@ -17,6 +17,7 @@ Knowledge is freedom. Take these, adapt them, and share what you learn.
 | [seedcraft-codex](skills/seedcraft-codex/SKILL.md) | Seedcraft Codex: the exact laws, lifecycle, registry schema, layer contracts and atomic save spec. |
 | [seed-playtest](skills/seed-playtest/SKILL.md) | Playtest plans, evidence-based build checks, and keep/kill/mutate gene selection. |
 | [seed-upgrade](skills/seed-upgrade/SKILL.md) | Reinvent an old prototype, project or skill to the current Seedcraft standard without losing the original or saves. |
+| [capability-improvement](skills/capability-improvement/SKILL.md) | Evidence-first, provider-neutral capability benchmarking and independent improvement; includes role profiles, runnable demo, and [video tutorial](skills/capability-improvement/Tutorial.md). |
 
 ## How to use a skill
 
@@ -42,7 +43,13 @@ python3 scripts/test_budget.py
 python3 scripts/test_multidimensional.py
 ```
 
-The other skills are written guides without automated tests.
+The capability improvement example also runs offline:
+
+```bash
+python3 skills/capability-improvement/scripts/demo.py
+```
+
+The remaining skills are written guides without automated tests.
 
 ## Contributing and license
 
